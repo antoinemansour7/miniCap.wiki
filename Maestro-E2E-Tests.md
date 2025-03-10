@@ -133,7 +133,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** Chatbot works correctly.
 
-
+[![Watch the video](https://img.youtube.com/vi/LgxBoR2WS9I/0.jpg)](https://youtu.be/LgxBoR2WS9I)
 
 ---
 
