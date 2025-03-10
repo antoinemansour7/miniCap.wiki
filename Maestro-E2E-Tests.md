@@ -18,7 +18,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** User lands on the **Profile screen** after logging in.
 
-📄 **Test file:** `testLogin.yaml`
+[![Watch the video](https://img.youtube.com/vi/CcrhRjat2kM/0.jpg)](https://youtu.be/CcrhRjat2kM)
 
 ---
 
