@@ -118,7 +118,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** The correct locations appear in search results.
 
-📄 **Test file:** `testSearchBar.yaml`
+[![Watch the video](https://img.youtube.com/vi/rFa5cS3GSw0/0.jpg)](https://youtu.be/rFa5cS3GSw0)
 
 ---
 
