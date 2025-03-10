@@ -104,7 +104,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** Shuttle tracking data appears correctly.
 
-📄 **Test file:** `testShuttle.yaml`
+[![Watch the video](https://img.youtube.com/vi/Sfyhx2NWFOc/0.jpg)](https://youtu.be/Sfyhx2NWFOc)
 
 ---
 
