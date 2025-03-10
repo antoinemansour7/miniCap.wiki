@@ -78,7 +78,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** Events are fetched and shown correctly.
 
-📄 **Test file:** `testGoogleCalendarFetch.yaml`
+[![Watch the video](https://img.youtube.com/vi/covuH2tvbIc/0.jpg)](https://youtu.be/covuH2tvbIc)
 
 ---
 
