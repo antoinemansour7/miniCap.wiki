@@ -49,7 +49,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** Profile page loads with user details and the schedule link.
 
-📄 **Test file:** `testProfile.yaml`
+![Watch the video](https://img.youtube.com/vi/87fbgPomP1Q/0.jpg)](https://youtu.be/87fbgPomP1Q)
 
 ---
 
@@ -64,7 +64,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** Profile picture updates successfully.
 
-📄 **Test file:** `testProfilePic.yaml`
+[![Watch the video](https://img.youtube.com/vi/uOshIFtpKLI/0.jpg)](https://youtu.be/uOshIFtpKLI)
 
 ---
 
