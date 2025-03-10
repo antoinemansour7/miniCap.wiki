@@ -3,7 +3,7 @@
 ## Overview
 This page documents the **E2E tests** implemented using **Maestro**, ensuring key user flows in the **FindMyClass** app work correctly.
 
-## 🔹 Tested Scenarios
+##  Tested Scenarios
 
 ### 1️⃣ Login Flow
 **Purpose:** Verify that users can log in successfully.
@@ -34,7 +34,7 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 ✅ **Expected Result:** User gets redirected to **Login screen**.
 
-📄 **Test file:** `testRegister.yaml`
+[![Watch the video](https://img.youtube.com/vi/tX7Nkw2SuUk/0.jpg)](https://youtu.be/tX7Nkw2SuUk)
 
 ---
 
