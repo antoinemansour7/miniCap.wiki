@@ -167,6 +167,33 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 
 [![Watch the video](https://img.youtube.com/vi/DnAEOfw4v-A/0.jpg)](https://youtu.be/DnAEOfw4v-A)
 
+## 1️⃣2️⃣ Indoor Directions in Building
+**Purpose:** Ensure users can get indoor directions within campus buildings.
+
+#### Steps:
+1. Navigate to the **Campus Map page**.
+2. Select a **building** from the list or map.
+3. Choose a **room or indoor location** within the building.
+4. Verify the indoor navigation path is clearly shown.
+
+✅ **Expected Result:** Clear indoor directions within the selected building are displayed correctly.
+
+[![Watch the video](https://img.youtube.com/vi/GrUIsRhok2I/0.jpg)](https://youtu.be/GrUIsRhok2I)
+
+---
+
+## 1️⃣3️⃣ Smart Planner Functionality
+**Purpose:** Verify that the Smart Planner suggests efficient routes based on the user's schedule.
+
+#### Steps:
+1. Open the **Smart Planner page**.
+2. Verify the planner fetches and displays the user's daily schedule.
+3. Confirm route suggestions between classes are logical and time-efficient.
+
+✅ **Expected Result:** Planner accurately suggests optimized routes according to the user's schedule.
+
+[![Watch the video](https://img.youtube.com/vi/vVfURwUcOCs/0.jpg)](https://youtu.be/vVfURwUcOCs)
+
 ## 🛠 Running the Tests
 To run **all E2E tests**, use:
 
