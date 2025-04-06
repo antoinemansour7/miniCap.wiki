@@ -3,7 +3,7 @@
 ## Overview
 This page documents the **E2E tests** implemented using **Maestro**, ensuring key user flows in the **FindMyClass** app work correctly.
 
-##  Tested Scenarios
+##  Tested Scenarios for Release 2
 
 ### 1️⃣ Login Flow
 **Purpose:** Verify that users can log in successfully.
@@ -136,6 +136,36 @@ This page documents the **E2E tests** implemented using **Maestro**, ensuring ke
 [![Watch the video](https://img.youtube.com/vi/LgxBoR2WS9I/0.jpg)](https://youtu.be/LgxBoR2WS9I)
 
 ---
+
+##  Tested Scenarios for Release 3
+
+## 🔟 Fetching from Different Google Calendars
+**Purpose:** Verify the app fetches and displays events from different linked Google Calendars.
+
+#### Steps:
+1. Navigate to the **Schedule page**.
+2. Tap on **"Sync Calendar"**.
+3. Select a **Google Account** from the displayed list.
+4. Select a **specific calendar** from the Google account.
+5. Confirm that events from the selected calendar are displayed.
+
+✅ **Expected Result:** Events from different calendars are fetched and displayed correctly.
+
+[![Watch the video](https://img.youtube.com/vi/QXP6sInyFb8/0.jpg)](https://youtu.be/QXP6sInyFb8)
+
+---
+
+## 1️⃣1️⃣ Next Class Directions Test
+**Purpose:** Ensure users can access directions to their next class.
+
+#### Steps:
+1. Navigate to the **Home page**.
+2. Tap on the button labeled **"Next Class"** (coordinates or button ID).
+3. Verify that the app shows the destination and the route clearly on the map.
+
+✅ **Expected Result:** User sees clear directions and route to the next class.
+
+[![Watch the video](https://img.youtube.com/vi/DnAEOfw4v-A/0.jpg)](https://youtu.be/DnAEOfw4v-A)
 
 ## 🛠 Running the Tests
 To run **all E2E tests**, use:
